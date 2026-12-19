@@ -6,5 +6,6 @@ if not user_input:
 else:
     print(f"User :- {user_input}")
     img = qrcode.make(user_input)
-    img.save('my_qr.png')
+    user_fileName = input('Enter the file name')
+    img.save(f"{user_fileName}.png")
     print('Qr code generated successfully')
